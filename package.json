@@ -1,0 +1,27 @@
+{
+  "name": "redis_mysql",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Manu2023Nawalakhe/redis_MySQL.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Manu2023Nawalakhe/redis_MySQL/issues"
+  },
+  "homepage": "https://github.com/Manu2023Nawalakhe/redis_MySQL#readme",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mysql2": "^3.16.0",
+    "redis": "^5.10.0"
+  }
+}
